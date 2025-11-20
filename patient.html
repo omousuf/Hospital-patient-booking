@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Portal</title>
+    <link rel="stylesheet" href="patient.css">
+</head>
+<body>
+    <header>
+        <div class="logo">MyHealth Portal</div>
+        <div class="patient-info">Welcome, John Doe</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#dashboard" class="active">Dashboard</a></li>
+            <li><a href="#appointments">Appointments</a></li>
+            <li><a href="#prescriptions">Prescriptions</a></li>
+            <li><a href="#history">Medical History</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <div class="dashboard-overview">
+                <div class="overview-card">
+                    <h3>Upcoming Appointments</h3>
+                    <p>You have 2 upcoming appointments.</p>
+                    <a href="#appointments">View Details</a>
+                </div>
+                <div class="overview-card">
+                    <h3>Active Prescriptions</h3>
+                    <p>You have 3 active prescriptions.</p>
+                    <a href="#prescriptions">View Details</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="appointments">
+            <h2>Appointments</h2>
+            <div class="appointment-list">
+                <h3>Upcoming Appointments</h3>
+                <ul>
+                    <li><strong>Dr. Smith</strong> - Cardiology - <strong>Oct 15, 2025</strong> at 10:00 AM</li>
+                    <li><strong>Dr. Jones</strong> - Dermatology - <strong>Nov 2, 2025</strong> at 2:30 PM</li>
+                </ul>
+                <h3>Past Appointments</h3>
+                <ul>
+                    <li><strong>Dr. Brown</strong> - General Checkup - <strong>Sep 20, 2025</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="prescriptions">
+            <h2>Prescriptions</h2>
+            <div class="prescription-grid">
+                <div class="prescription-card">
+                    <h3>Lisinopril</h3>
+                    <p><strong>Dosage:</strong> 10mg, once daily</p>
+                    <p><strong>Refills Left:</strong> 2</p>
+                    <button>Request Refill</button>
+                </div>
+                <div class="prescription-card">
+                    <h3>Metformin</h3>
+                    <p><strong>Dosage:</strong> 500mg, twice daily</p>
+                    <p><strong>Refills Left:</strong> 1</p>
+                    <button>Request Refill</button>
+                </div>
+                <div class="prescription-card">
+                    <h3>Atorvastatin</h3>
+                    <p><strong>Dosage:</strong> 20mg, once daily</p>
+                    <p><strong>Refills Left:</strong> 3</p>
+                    <button>Request Refill</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="history">
+            <h2>Medical History</h2>
+            <div class="history-item">
+                <h3>Allergy to Penicillin</h3>
+                <p><strong>Reported:</strong> Jan 10, 2020</p>
+            </div>
+            <div class="history-item">
+                <h3>Appendectomy</h3>
+                <p><strong>Date:</strong> May 15, 2018</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MyHealth Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
